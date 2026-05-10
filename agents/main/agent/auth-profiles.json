@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "profiles": {
+    "anthropic:default": {
+      "type": "api_key",
+      "provider": "anthropic",
+      "key": "AIzaSyDhHs0KrTcCHaEf7YNqwqUw9XwiACLTvgo"
+    },
+    "google:default": {
+      "type": "api_key",
+      "provider": "google",
+      "key": "AIzaSyDA2Z12t4xrNP324UibnCNpyIDiUk29WGs"
+    }
+  },
+  "usageStats": {
+    "anthropic:default": {
+      "errorCount": 0,
+      "lastUsed": 1773389273557
+    },
+    "google:default": {
+      "errorCount": 0,
+      "lastUsed": 1774620386515
+    }
+  }
+}
